@@ -1,0 +1,66 @@
+{
+  // --- General Editor & File Cleanup ---
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "files.autoSave": "afterDelay",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.bracketPairColorization.enabled": true,
+  // "editor.guides.bracketPairs": "active",
+
+  // --- Python & FastAPI (PEP 8 & Type Safety) ---
+  "[python]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.codeActionsOnSave": {
+      // "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    }
+  },
+  "python.languageServer": "Pylance",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.indexing": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "python.terminal.activateEnvironment": true,
+
+  // ruff
+  "ruff.lint.ignore": [
+    "B008", // Do not perform function calls in argument defaults (common in FastAPI/Typer)
+    "F401", // Ignore a single rule (unused imports)
+    "D", // Ignore an entire category (all pydocstyle rules)
+    "E501" // Ignore line-too-long errors
+    // "F841" // Local variable is assigned to but never used
+    // "E402", // Module level import not at top of file
+    // "S101"  // Use of assert detected (helpful to ignore in test files)
+  ],
+
+  // --- Jinja2 & HTML ---
+  "files.associations": {
+    "*.html": "jinja-html",
+    "*.jinja": "jinja-html",
+    "*.jinja2": "jinja-html",
+    "*.j2": "jinja-html"
+  },
+  "emmet.includeLanguages": {
+    "jinja-html": "html"
+  },
+  "[html][django-html][jinja][jinja-html][twig]": {
+    "editor.tabSize": 2,
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "monosans.djlint"
+  },
+
+  // --- SQLAlchemy & Workspace Hygiene ---
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.pytest_cache": true,
+    "**/.ruff_cache": true
+  },
+  "search.exclude": {
+    "**/.venv": true,
+    "**/venv": true
+  }
+}
