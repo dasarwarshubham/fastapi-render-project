@@ -4,9 +4,9 @@ A lightweight REST API built with **FastAPI** and deployed on **Render**.
 
 ## Live Deployment
 
-- **Base URL:** https://fastapi-render-project-8j9a.onrender.com/
-- **Swagger UI Docs:** https://fastapi-render-project-8j9a.onrender.com/docs
-- **ReDoc:** https://fastapi-render-project-8j9a.onrender.com/redoc
+- **Base URL:** https://fastapi-blogs-app-oil6.onrender.com/
+- **Swagger UI Docs:** https://fastapi-blogs-app-oil6.onrender.com/docs
+- **ReDoc:** https://fastapi-blogs-app-oil6.onrender.com/redoc
 
 > **Note:** Free Render instances spin down after inactivity, so the first request may take ~30–50 seconds to wake up.
 
